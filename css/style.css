@@ -1,0 +1,49 @@
+/* Reset simple */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html,body { height: 100%; font-family: Inter, Arial, Helvetica, sans-serif; color:#222; }
+
+/* Header */
+.header {
+  position: fixed; top: 0; left: 0; right: 0;
+  height: 64px; display:flex; align-items:center; justify-content:space-between;
+  padding: 0 20px; background:#0b0b0b; color: #fff; z-index:100;
+}
+.logo { font-weight:700; font-size:1.2rem; }
+.nav { display:flex; gap:18px; }
+.nav a { color:#fff; text-decoration:none; font-weight:500; }
+.menu-btn { display:none; background:transparent; border:none; color:white; font-size:1.6rem; cursor:pointer; }
+
+/* Hero */
+.hero {
+  height: calc(100vh - 64px); padding-top:64px;
+  display:flex; align-items:center;
+  background: url("https://images.unsplash.com/photo-1535223289827-42f1e9919769?q=80&w=1600&auto=format&fit=crop&ixlib=rb-4.0.3&s=1") center/cover no-repeat;
+}
+.hero-text { margin-left:48px; max-width:600px; color:#fff; background: rgba(0,0,0,0.25); padding:24px; border-radius:8px; }
+.hero-text h1 { font-size:2.2rem; margin-bottom:8px; }
+.btn { display:inline-block; margin-top:12px; padding:10px 18px; background:#00b8d9; color:#fff; border-radius:6px; text-decoration:none; }
+
+/* Sections */
+section { padding:80px 20px; }
+.servicios { background:#f7f7f7; }
+.services-grid { display:grid; gap:20px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); max-width:1100px; margin:20px auto; }
+.service-card { background:#fff; padding:18px; border-radius:8px; box-shadow: 0 6px 20px rgba(15,15,15,0.06); }
+
+/* Equipo */
+.equipo-grid { display:flex; gap:20px; justify-content:center; flex-wrap:wrap; margin-top:20px; }
+.persona { width:220px; background:#fff; padding:16px; border-radius:8px; text-align:center; box-shadow:0 6px 20px rgba(0,0,0,0.05); }
+
+/* Contacto */
+.form { max-width:480px; margin:0 auto; display:flex; flex-direction:column; gap:10px; }
+input, textarea { padding:10px; border-radius:6px; border:1px solid #ddd; width:100%; }
+.feedback { text-align:center; margin-top:12px; color:green; }
+
+/* Footer */
+.footer { text-align:center; padding:20px; background:#0b0b0b; color:#fff; }
+
+/* Responsive */
+@media (max-width: 768px) {
+  .nav { display:none; position: absolute; right: 12px; top:64px; background:#0b0b0b; flex-direction:column; padding:12px; border-radius:6px; }
+  .menu-btn { display:block; }
+  .hero-text { margin: 100px 20px 20px 20px; }
+}

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>NovaTech | Innovación Inteligente</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="shortcut icon" href="img/favicon.png" type="image/png" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="logo">NovaTech</div>
+    <nav id="nav" class="nav">
+      <a href="#inicio">Inicio</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#equipo">Equipo</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <button id="menu-btn" class="menu-btn" aria-label="Abrir menú">☰</button>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <div class="hero-text">
+        <h1>Innovación que transforma</h1>
+        <p>Desarrollamos soluciones tecnológicas modernas para impulsar tu negocio.</p>
+        <a class="btn" href="#contacto">Comenzar</a>
+      </div>
+    </section>
+
+    <section id="servicios" class="servicios">
+      <h2>Nuestros Servicios</h2>
+      <div class="services-grid">
+        <article class="service-card">
+          <h3>Desarrollo Web</h3>
+          <p>Creación de sitios y sistemas web modernos, rápidos y seguros.</p>
+        </article>
+        <article class="service-card">
+          <h3>Apps Móviles</h3>
+          <p>Aplicaciones nativas e híbridas para Android y iOS.</p>
+        </article>
+        <article class="service-card">
+          <h3>Automatización</h3>
+          <p>Soluciones con IA que optimizan procesos empresariales.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="equipo" class="equipo">
+      <h2>Equipo</h2>
+      <div class="equipo-grid">
+        <div class="persona">
+          <h3>Gaston Cerrutti</h3>
+          <p>CEO & UX Specialist</p>
+        </div>
+        <div class="persona">
+          <h3>Gaston Cerrutti</h3>
+          <p>Full Stack Developer</p>
+        </div>
+        <div class="persona">
+          <h3>Gaston Cerrutti</h3>
+          <p>AI Engineer</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="contacto">
+      <h2>Contacto</h2>
+      <form id="formulario" class="form">
+        <label for="nombre">Nombre</label>
+        <input id="nombre" type="text" required />
+
+        <label for="email">Email</label>
+        <input id="email" type="email" required />
+
+        <label for="mensaje">Mensaje</label>
+        <textarea id="mensaje" rows="5" required></textarea>
+
+        <button type="submit" class="btn">Enviar</button>
+      </form>
+
+      <p id="feedback" class="feedback" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2025 NovaTech. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
