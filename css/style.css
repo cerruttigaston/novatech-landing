@@ -46,4 +46,5 @@ input, textarea { padding:10px; border-radius:6px; border:1px solid #ddd; width:
   .nav { display:none; position: absolute; right: 12px; top:64px; background:#0b0b0b; flex-direction:column; padding:12px; border-radius:6px; }
   .menu-btn { display:block; }
   .hero-text { margin: 100px 20px 20px 20px; }
-}
+}/* ajuste visual final */
+
