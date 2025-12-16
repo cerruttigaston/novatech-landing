@@ -28,4 +28,5 @@ form.addEventListener('submit', (e) => {
   feedback.innerText = '¡Mensaje enviado correctamente! Gracias.';
   form.reset();
 });// validación básica agregada
+// validación básica agregada
 
