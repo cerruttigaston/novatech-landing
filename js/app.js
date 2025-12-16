@@ -27,4 +27,5 @@ form.addEventListener('submit', (e) => {
   feedback.style.color = 'green';
   feedback.innerText = '¡Mensaje enviado correctamente! Gracias.';
   form.reset();
-});
+});// validación básica agregada
+
